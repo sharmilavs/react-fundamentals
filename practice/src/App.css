@@ -1,0 +1,8 @@
+.maincontainer{
+    display:flex;
+    border-radius: 25px;
+   margin: 10px;
+    padding: 50px;
+    gap: 50px;
+    font-weight: bold;
+}

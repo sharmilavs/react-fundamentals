@@ -1,0 +1,27 @@
+.name{
+    font-size: 30px;
+    font-weight: bold;
+    color: black;
+}
+.cost{
+    font-size:30px;
+    font-weight: bold;
+    color:blue;
+}
+.container{
+    border:1px solid black;
+    border-radius: 10px;
+    padding-left: 50px;
+    padding: auto;
+    padding-right: 50px;
+}
+.stock{
+    font-size: 30px;
+    font-weight: bold;
+    color:green;
+}
+.stock1{
+     font-size: 30px;
+    font-weight: bold;
+    color:red;
+}
